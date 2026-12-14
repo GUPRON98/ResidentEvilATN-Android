@@ -1,0 +1,4 @@
+build/
+jar_tmp/
+*.keystore
+*.idsig

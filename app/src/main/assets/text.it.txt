@@ -1,0 +1,53 @@
+﻿[version]
+app=Resident Evil
+locale=it
+
+[game]
+load=Carica..
+unload=Finisci..
+gameover=Fine
+continue=Continua
+bullets=Colpi
+score=Punti
+start=Inizio
+effect=Effetti
+bgm=Musica
+nosound=Muto
+clear=Completato
+congrat=Congratulazioni!
+help=Aiuto
+title=Titolo
+
+[softkeys]
+exit=Esci
+help=Aiuto
+back=Indietro
+pause=Pausa
+continue=Continua
+title=Titolo
+ok=OK
+
+[instructions]
+Living Mobile presenta: RESIDENT EVIL - Assalto all'incubo\n \n Emergenza! Abbiamo ricevuto un SOS dall'antico castello fuori città, dove pare abbiano luogo orribili fenomeni! Vai lì e osserva!\n \n Controlla Resident Evil con il joystick o con i tasti:\n \n 4/sinistra: mira sinistra\n 6/destra: mira destra\n 2/sopra: mira in alto\n 8/sotto: mira in basso\n 1/3: ricarica arma\n 5/fuoco: spara\n */#: cambia l'arma \n 0: scegli l'arma\n \n  Spara ai contenitori per ottenere nuove armi, munizioni o medikit.\n Le porte marroni sono aperte, per quelle verdi ti serve la chiave..\n Stai sempre attento alla tua salute!\n Tutti i mostri hanno punti deboli! Osservali e mira bene per finire questo orrore!\n \n E adesso divertiti con RESIDENT EVIL. ...\n \n (c) 2004 Capcom. Tutti i diritti riservati. \n prodotto by Livingmobile GmbH.\n www.livingmobile.net
+
+[text]
+1=rimosso
+2=Emergenza! È arrivato un SOS da qui! La chiave che si trova dietro la porta è quella di un altro colore.
+3=I mostri hanno punti deboli. Trovali e colpiscili!
+4=I colpi sono contati, non sprecarli.
+5=I mostri stanno diventando feroci. Riuscirai a sopravvivere?
+6=La porta è chiusa!
+7=La porta si apre con la chiave trovata!
+8=Abbiamo trovato e salvato un cane! "bow-bow"
+9=Abbiamo trovato e salvato un cane. "Grazie"
+10=Abbiamo trovato e salvato una donna. "Grazie"
+11=Abbiamo trovato e salvato un uomo. "Grazie"
+12=Il caso è stato risolto.
+13=Missione compiuta!
+
+[locale]
+English
+Deutsch
+Français
+Español
+Italiano
