@@ -1,21 +1,12 @@
-# Resident Evil: Assault The Nightmare (J2ME Native Android Port)
+# ResidentEvilATN — Android
 
-Native Android port of **Resident Evil: Assault The Nightmare (J2ME Native Android Port)** (`128x144`) with custom sculpted handheld controls, portrait/landscape support, and built-in **⚡ CHEAT** menu.
+Port komunitas edisi Java ME untuk Android dengan tampilan layar penuh, kontrol sentuh, dan menu cheat.
 
-## Download APK
-Download `ResidentEvilATN.apk` from the [Releases](https://github.com/GUPRON98/ResidentEvilATN-Android/releases/tag/v1.0.0) page or directly from this repository.
+**[Unduh ResidentEvilATN.apk dari GitHub Releases](../../releases/latest)** · Android 5.0 ke atas
 
-## Built-in ⚡ CHEAT Features
-- God Mode / HP 99 (`b.b0.a = 99`)
-- Infinite Ammo / No Reload (`b.b0.o[]`)
-- 1-Hit KO / Super Damage (`b.b0.b = 999`)
-- Freeze Timer (`b.bd = 180`)
-- Unlock All 4 Weapons (`b.b0.n[]`, `b.b0.t = 4`)
+## Instalasi dan cara pakai
 
-## Controls
-- **D-Pad**: Movement (`2 / 8 / 4 / 6`)
-- **5 / FIRE**: Action / Attack / Confirm (`5`)
-- **0 / 1 / 3 / 7 / 9**: Secondary / Special Actions
-- **OK / L** & **BACK / R**: Left / Right Softkeys (`-6` / `-7`)
-- **⚙ OPSI**: Screen mode, orientation, audio mute, control opacity
-- **⚡ CHEAT**: In-game cheat menu
+1. Buka **Releases**, lalu unduh **ResidentEvilATN.apk** dari bagian **Assets**.
+2. Buka APK dan ikuti petunjuk pemasangan Android.
+
+Ini adalah port komunitas.
